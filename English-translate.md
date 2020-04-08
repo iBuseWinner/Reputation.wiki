@@ -1,4 +1,4 @@
-messages:
+> messages:
   #Prefix before all messages (%prefix%)
   #Префикс перед всеми сообщениями (%prefix%)
   prefix: "&6Reputation &8>>&7"
