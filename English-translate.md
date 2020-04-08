@@ -1,4 +1,4 @@
-`messages:
+messages:
   #Prefix before all messages (%prefix%)
   #Префикс перед всеми сообщениями (%prefix%)
   prefix: "&6Reputation &8>>&7"
@@ -54,4 +54,4 @@
     errors:
       connect: '%prefix% &cError when connecting to %type%!'
       disconnect: '%prefix% &cError when disconnecting from %type%!'
-      statement: '%prefix% &cAn error occurred while executing a request to %type%!'`
+      statement: '%prefix% &cAn error occurred while executing a request to %type%!'
